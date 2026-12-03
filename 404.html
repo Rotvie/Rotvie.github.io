@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Moved to rotvie.com</title>
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>
+(function () {
+  var p = location.pathname, to = "/";
+  var m = p.match(/^\/blog\/\d{4}\/([^\/]+)\/?$/);
+  if (m) to = "/writing/" + m[1] + "/";
+  else if (/^\/blog(\/|$)/.test(p)) to = "/writing/";
+  else if (/^\/publications(\/|$)/.test(p)) to = "/papers/";
+  else if (/^\/projects(\/|$)/.test(p)) to = "/projects/";
+  else if (/^\/(cv|news)(\/|$)/.test(p)) to = "/cv/";
+  location.replace("https://rotvie.com" + to);
+})();
+</script>
+<style>body{font:18px/1.5 system-ui,sans-serif;max-width:36em;margin:20vh auto;padding:0 1em}</style>
+</head>
+<body>
+<p>This site moved to <a href="https://rotvie.com/">rotvie.com</a>.</p>
+</body>
+</html>

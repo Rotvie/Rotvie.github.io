@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Ricardo Huaman</title>
+  <link href="https://rotvie.com/"/>
+  <link rel="self" href="https://rotvie.github.io/feed.xml"/>
+  <id>https://rotvie.github.io/</id>
+  <updated>2026-12-02T00:00:00Z</updated>
+  <author><name>Ricardo Huaman</name></author>
+  <entry>
+    <title>This blog moved to rotvie.com</title>
+    <link href="https://rotvie.com/writing/"/>
+    <id>https://rotvie.com/writing/#moved</id>
+    <updated>2026-12-02T00:00:00Z</updated>
+    <summary>All posts now live at https://rotvie.com/writing/. Subscribe to the new feed: https://rotvie.com/rss.xml</summary>
+  </entry>
+</feed>
