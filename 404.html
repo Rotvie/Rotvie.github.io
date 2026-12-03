@@ -8,6 +8,7 @@
 <script>
 (function () {
   var p = location.pathname, to = "/";
+  if (/^\/assets\/pdf\/cv\.pdf$/.test(p)) { location.replace("https://rotvie.com/cv.pdf"); return; }
   var m = p.match(/^\/blog\/\d{4}\/([^\/]+)\/?$/);
   if (m) to = "/writing/" + m[1] + "/";
   else if (/^\/blog(\/|$)/.test(p)) to = "/writing/";
